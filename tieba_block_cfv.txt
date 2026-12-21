@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! Version: 202612200448
+! Version: 202612210438
 ! Title: Block CFVDaiDai
 ! Expires: 2 hours (update frequency)
 tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.6a3302b7.Zje0sqT3aaYfCT05K91HtA"])
@@ -13181,3 +13181,12 @@ tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.86d3daf8.aLrSFPAJio62u
 tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.23b890cd.7p7572XoAW7zcK5Z8s3Qdw"])
 tieba.baidu.com##.pb-comment-item:has(> .user-info a.avatar[href*="id=tb.1.23b890cd.7p7572XoAW7zcK5Z8s3Qdw"])
 tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.23b890cd.7p7572XoAW7zcK5Z8s3Qdw"])
+tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.a1d5ee6c.uJ2I7pozho_IQ1s9kTZkbA"])
+tieba.baidu.com##.pb-comment-item:has(> .user-info a.avatar[href*="id=tb.1.a1d5ee6c.uJ2I7pozho_IQ1s9kTZkbA"])
+tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.a1d5ee6c.uJ2I7pozho_IQ1s9kTZkbA"])
+tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.99eed4d8.1FvpNEWy3VLArExe1E6swg"])
+tieba.baidu.com##.pb-comment-item:has(> .user-info a.avatar[href*="id=tb.1.99eed4d8.1FvpNEWy3VLArExe1E6swg"])
+tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.99eed4d8.1FvpNEWy3VLArExe1E6swg"])
+tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.f1e16965.W1D0XLJYyuQT4tPqwpjmMA"])
+tieba.baidu.com##.pb-comment-item:has(> .user-info a.avatar[href*="id=tb.1.f1e16965.W1D0XLJYyuQT4tPqwpjmMA"])
+tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.f1e16965.W1D0XLJYyuQT4tPqwpjmMA"])
