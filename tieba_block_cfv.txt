@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! Version: 202612230241
+! Version: 202612231432
 ! Title: Block CFVDaiDai
 ! Expires: 2 hours (update frequency)
 tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.6a3302b7.Zje0sqT3aaYfCT05K91HtA"])
@@ -13205,3 +13205,6 @@ tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.8dffb803.C6I2N0fYrOAVJ
 tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.4bd4b9d3.cW8uWJTV3ei6XG67Q1d_2w"])
 tieba.baidu.com##.pb-comment-item:has(> .user-info a.avatar[href*="id=tb.1.4bd4b9d3.cW8uWJTV3ei6XG67Q1d_2w"])
 tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.4bd4b9d3.cW8uWJTV3ei6XG67Q1d_2w"])
+tieba.baidu.com##.thread-card:has(a.avatar[href*="id=tb.1.aef2924c.HdSxg5G610VpSHjjfxDalg"])
+tieba.baidu.com##.pb-comment-item:has(> .user-info a.avatar[href*="id=tb.1.aef2924c.HdSxg5G610VpSHjjfxDalg"])
+tieba.baidu.com##.pb-lzl-item:has(a.avatar[href*="id=tb.1.aef2924c.HdSxg5G610VpSHjjfxDalg"])
