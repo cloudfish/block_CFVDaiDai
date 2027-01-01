@@ -2,7 +2,7 @@
 // @name    呆呆屏蔽器
 // @author  游鱼Dream
 // @description 在雀魂吧屏蔽某人
-// @version     2.112
+// @version     2.113
 // @include     *tieba.baidu.com/p/*
 // @include     *tieba.baidu.com/*
 // @include     *tieba.baidu.com/f?*
@@ -4512,6 +4512,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 "tb.1.ef56a1bd.FQIZAIGpZq0XKvE87gv9sA",
 "tb.1.19120f99.6j1wPZqsmyr-RTI2rBAQig",
 "tb.1.3f98a3c3._aRWvnUAWBHWxeixuYhbqg",
+"tb.1.92047242.U_6RMlQNsUVPpL_jneAHIA",
 	]; /* Blacklist Ends Here */
 
 	var isBlocked = function(id) {
